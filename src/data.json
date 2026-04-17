@@ -1,0 +1,746 @@
+[
+  {
+    "id": 1,
+    "name": "Frontend Developer",
+    "recommendations": [
+      {
+        "title": "React/Vue/Angular - Master a modern JavaScript framework",
+        "learningLinks": [
+          {
+            "title": "React Official Documentation",
+            "url": "https://react.dev",
+            "description": "Official React docs with interactive tutorials and API reference",
+            "platform": "Official"
+          },
+          {
+            "title": "React Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+            "description": "Comprehensive 11-hour React course covering basics to advanced",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Vue.js Official Guide",
+            "url": "https://vuejs.org/guide/",
+            "description": "Complete Vue.js documentation with interactive examples",
+            "platform": "Official"
+          },
+          {
+            "title": "Angular - Official Docs",
+            "url": "https://angular.io/docs",
+            "description": "Comprehensive Angular framework documentation",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "CSS & Responsive Design - Create beautiful, adaptive user interfaces",
+        "learningLinks": [
+          {
+            "title": "CSS-Tricks",
+            "url": "https://css-tricks.com",
+            "description": "Daily articles about CSS, HTML, JavaScript and web design",
+            "platform": "Blog"
+          },
+          {
+            "title": "Responsive Design Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=srvUrAsNHVQ",
+            "description": "Learn responsive design principles and media queries",
+            "platform": "YouTube"
+          },
+          {
+            "title": "MDN - CSS Learning Guide",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn/CSS",
+            "description": "Mozilla's comprehensive CSS learning resource",
+            "platform": "MDN"
+          },
+          {
+            "title": "Tailwind CSS Documentation",
+            "url": "https://tailwindcss.com/docs",
+            "description": "Utility-first CSS framework with excellent documentation",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "JavaScript ES6+ - Deepen your understanding of modern JavaScript",
+        "learningLinks": [
+          {
+            "title": "MDN JavaScript Guide",
+            "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+            "description": "Complete JavaScript language guide from Mozilla",
+            "platform": "MDN"
+          },
+          {
+            "title": "JavaScript.info",
+            "url": "https://javascript.info/",
+            "description": "Modern JavaScript from basics to advanced concepts",
+            "platform": "Tutorial"
+          },
+          {
+            "title": "Eloquent JavaScript Book",
+            "url": "https://eloquentjavascript.net/",
+            "description": "Free online book covering JavaScript comprehensively",
+            "platform": "Book"
+          },
+          {
+            "title": "ES6+ Features Course - Udemy",
+            "url": "https://www.udemy.com/course/modern-javascript-es6-classes-arrow-functions/",
+            "description": "Deep dive into ES6+ features and modern JavaScript",
+            "platform": "Udemy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Backend Developer",
+    "recommendations": [
+      {
+        "title": "Node.js/Express or Python/Django - Learn server-side frameworks",
+        "learningLinks": [
+          {
+            "title": "Node.js Official Documentation",
+            "url": "https://nodejs.org/en/docs/",
+            "description": "Official Node.js documentation and API reference",
+            "platform": "Official"
+          },
+          {
+            "title": "Express.js Guide",
+            "url": "https://expressjs.com/",
+            "description": "Fast, unopinionated web framework for Node.js",
+            "platform": "Official"
+          },
+          {
+            "title": "Django Official Documentation",
+            "url": "https://docs.djangoproject.com/",
+            "description": "Complete Django web framework documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "Backend Development Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=pFQNFUojVTU",
+            "description": "Comprehensive backend development with Node.js and Express",
+            "platform": "YouTube"
+          }
+        ]
+      },
+      {
+        "title": "SQL & Database Design - Master data storage and retrieval",
+        "learningLinks": [
+          {
+            "title": "PostgreSQL Documentation",
+            "url": "https://www.postgresql.org/docs/",
+            "description": "PostgreSQL official documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "MySQL Official Docs",
+            "url": "https://dev.mysql.com/doc/",
+            "description": "MySQL server documentation and reference",
+            "platform": "Official"
+          },
+          {
+            "title": "SQL Tutorial - W3Schools",
+            "url": "https://www.w3schools.com/sql/",
+            "description": "Interactive SQL tutorial with examples",
+            "platform": "Tutorial"
+          },
+          {
+            "title": "Database Design Course - Coursera",
+            "url": "https://www.coursera.org/learn/database-design-postgresql",
+            "description": "Learn database design with PostgreSQL",
+            "platform": "Coursera"
+          }
+        ]
+      },
+      {
+        "title": "RESTful APIs & Authentication - Build secure and scalable backends",
+        "learningLinks": [
+          {
+            "title": "REST API Best Practices",
+            "url": "https://restfulapi.net/",
+            "description": "Comprehensive guide to RESTful API design",
+            "platform": "Tutorial"
+          },
+          {
+            "title": "JWT Authentication Guide",
+            "url": "https://jwt.io/introduction",
+            "description": "JSON Web Tokens introduction and implementation",
+            "platform": "Official"
+          },
+          {
+            "title": "OAuth 2.0 Security",
+            "url": "https://oauth.net/2/",
+            "description": "OAuth 2.0 authorization framework specification",
+            "platform": "Official"
+          },
+          {
+            "title": "Secure API Development - Udacity",
+            "url": "https://www.udacity.com/course/securing-applications--ud733",
+            "description": "Learn to build secure APIs and protect user data",
+            "platform": "Udacity"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Full Stack Developer",
+    "recommendations": [
+      {
+        "title": "Frontend framework (React/Vue) + Backend framework (Node/Django)",
+        "learningLinks": [
+          {
+            "title": "Full Stack Web Development - The Odin Project",
+            "url": "https://www.theodinproject.com/",
+            "description": "Comprehensive full-stack curriculum covering frontend and backend",
+            "platform": "Tutorial"
+          },
+          {
+            "title": "MERN Stack Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=DYvDE4CD-Mc",
+            "description": "Build full-stack apps with MongoDB, Express, React, Node",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Django + React Course - Udemy",
+            "url": "https://www.udemy.com/course/full-stack-web-development-with-django-and-react/",
+            "description": "Build complete web applications with Django backend and React frontend",
+            "platform": "Udemy"
+          },
+          {
+            "title": "Full Stack Python",
+            "url": "https://www.fullstackpython.com/",
+            "description": "Resource for Python full-stack development",
+            "platform": "Tutorial"
+          }
+        ]
+      },
+      {
+        "title": "Database design and management (SQL/NoSQL)",
+        "learningLinks": [
+          {
+            "title": "MongoDB University",
+            "url": "https://university.mongodb.com/",
+            "description": "Free MongoDB courses and certifications",
+            "platform": "Official"
+          },
+          {
+            "title": "Relational vs NoSQL - Pluralsight",
+            "url": "https://www.pluralsight.com/courses/relational-databases",
+            "description": "Understanding database design patterns",
+            "platform": "Pluralsight"
+          },
+          {
+            "title": "Database Design Fundamentals",
+            "url": "https://www.youtube.com/watch?v=wj-kj0uTIjs",
+            "description": "Learn SQL and database design principles",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Redis Documentation",
+            "url": "https://redis.io/documentation",
+            "description": "In-memory data structure store documentation",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "DevOps basics - Deployment, CI/CD, and containerization",
+        "learningLinks": [
+          {
+            "title": "Docker Official Documentation",
+            "url": "https://docs.docker.com/",
+            "description": "Complete Docker documentation and tutorials",
+            "platform": "Official"
+          },
+          {
+            "title": "CI/CD with GitHub Actions",
+            "url": "https://docs.github.com/en/actions",
+            "description": "Automate workflows with GitHub Actions",
+            "platform": "Official"
+          },
+          {
+            "title": "DevOps Crash Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=j5Zf0H6i1sI",
+            "description": "Introduction to DevOps, Docker, and Kubernetes",
+            "platform": "YouTube"
+          },
+          {
+            "title": "GitLab CI/CD Documentation",
+            "url": "https://docs.gitlab.com/ee/ci/",
+            "description": "GitLab continuous integration and deployment",
+            "platform": "Official"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "DevOps Engineer",
+    "recommendations": [
+      {
+        "title": "Docker & Containerization - Manage application deployment",
+        "learningLinks": [
+          {
+            "title": "Docker Official Docs",
+            "url": "https://docs.docker.com/",
+            "description": "Complete Docker documentation and guide",
+            "platform": "Official"
+          },
+          {
+            "title": "Docker for Beginners - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo",
+            "description": "Comprehensive Docker tutorial for beginners",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Docker Mastery - Udemy",
+            "url": "https://www.udemy.com/course/docker-mastery/",
+            "description": "Master Docker with hands-on labs",
+            "platform": "Udemy"
+          },
+          {
+            "title": "Podman Documentation",
+            "url": "https://podman.io/",
+            "description": "Container engine alternative to Docker",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "Kubernetes - Orchestrate containerized applications at scale",
+        "learningLinks": [
+          {
+            "title": "Kubernetes Official Documentation",
+            "url": "https://kubernetes.io/docs/",
+            "description": "Complete Kubernetes documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "Kubernetes for Beginners - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=X48VcMt3PqI",
+            "description": "4-hour comprehensive Kubernetes introduction",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Linux Academy - Kubernetes",
+            "url": "https://linuxacademy.com/",
+            "description": "Hands-on Kubernetes training courses",
+            "platform": "Academy"
+          },
+          {
+            "title": "Certified Kubernetes Administrator (CKA)",
+            "url": "https://www.cncf.io/certification/cka/",
+            "description": "Official CKA certification and study materials",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "CI/CD Pipelines - Automate testing and deployment processes",
+        "learningLinks": [
+          {
+            "title": "GitHub Actions Documentation",
+            "url": "https://docs.github.com/en/actions",
+            "description": "Official GitHub Actions documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "GitLab CI/CD",
+            "url": "https://docs.gitlab.com/ee/ci/",
+            "description": "GitLab's built-in CI/CD platform",
+            "platform": "Official"
+          },
+          {
+            "title": "Jenkins Documentation",
+            "url": "https://www.jenkins.io/doc/",
+            "description": "Jenkins automation server documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "CI/CD Fundamentals - Pluralsight",
+            "url": "https://www.pluralsight.com/courses/continuous-integration-pipeline",
+            "description": "Understanding CI/CD pipelines and best practices",
+            "platform": "Pluralsight"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Data Scientist",
+    "recommendations": [
+      {
+        "title": "Python & Statistical Analysis - Master data processing and analysis",
+        "learningLinks": [
+          {
+            "title": "Python Official Documentation",
+            "url": "https://docs.python.org/3/",
+            "description": "Official Python documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "NumPy Documentation",
+            "url": "https://numpy.org/doc/",
+            "description": "NumPy numerical computing library",
+            "platform": "Official"
+          },
+          {
+            "title": "Pandas Documentation",
+            "url": "https://pandas.pydata.org/docs/",
+            "description": "Pandas data analysis and manipulation library",
+            "platform": "Official"
+          },
+          {
+            "title": "Statistics and Probability Course - Khan Academy",
+            "url": "https://www.khanacademy.org/math/statistics-probability",
+            "description": "Free comprehensive statistics and probability course",
+            "platform": "Khan Academy"
+          }
+        ]
+      },
+      {
+        "title": "Machine Learning Algorithms - Learn ML, Deep Learning fundamentals",
+        "learningLinks": [
+          {
+            "title": "Scikit-learn Documentation",
+            "url": "https://scikit-learn.org/stable/",
+            "description": "Scikit-learn machine learning library",
+            "platform": "Official"
+          },
+          {
+            "title": "TensorFlow Documentation",
+            "url": "https://www.tensorflow.org/",
+            "description": "TensorFlow deep learning framework",
+            "platform": "Official"
+          },
+          {
+            "title": "Machine Learning Course - Andrew Ng (Coursera)",
+            "url": "https://www.coursera.org/learn/machine-learning",
+            "description": "Foundational machine learning course by Andrew Ng",
+            "platform": "Coursera"
+          },
+          {
+            "title": "Deep Learning Specialization - Coursera",
+            "url": "https://www.coursera.org/specializations/deep-learning",
+            "description": "Comprehensive deep learning specialization",
+            "platform": "Coursera"
+          }
+        ]
+      },
+      {
+        "title": "Data Visualization - Present insights through compelling visualizations",
+        "learningLinks": [
+          {
+            "title": "Matplotlib Documentation",
+            "url": "https://matplotlib.org/",
+            "description": "Matplotlib visualization library",
+            "platform": "Official"
+          },
+          {
+            "title": "Seaborn Documentation",
+            "url": "https://seaborn.pydata.org/",
+            "description": "Statistical data visualization library",
+            "platform": "Official"
+          },
+          {
+            "title": "Plotly Documentation",
+            "url": "https://plotly.com/python/",
+            "description": "Interactive visualization library",
+            "platform": "Official"
+          },
+          {
+            "title": "Data Visualization Course - Coursera",
+            "url": "https://www.coursera.org/learn/datavisualization",
+            "description": "Principles of data visualization",
+            "platform": "Coursera"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "QA Engineer",
+    "recommendations": [
+      {
+        "title": "Test Automation - Learn Selenium, Cypress, or Playwright",
+        "learningLinks": [
+          {
+            "title": "Selenium Documentation",
+            "url": "https://www.selenium.dev/documentation/",
+            "description": "Official Selenium WebDriver documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "Cypress Documentation",
+            "url": "https://docs.cypress.io/",
+            "description": "Cypress end-to-end testing framework",
+            "platform": "Official"
+          },
+          {
+            "title": "Playwright Documentation",
+            "url": "https://playwright.dev/",
+            "description": "Playwright browser automation library",
+            "platform": "Official"
+          },
+          {
+            "title": "Test Automation Bootcamp - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=0c5D4sNgSp4",
+            "description": "Test automation with Selenium and Python",
+            "platform": "YouTube"
+          }
+        ]
+      },
+      {
+        "title": "Manual Testing Methodologies - Understand QA processes and documentation",
+        "learningLinks": [
+          {
+            "title": "ISTQB Certification",
+            "url": "https://www.istqb.org/",
+            "description": "International Software Testing Qualifications Board certification",
+            "platform": "Official"
+          },
+          {
+            "title": "QA Testing Full Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=GW6sMXj5f4c",
+            "description": "Comprehensive QA testing methodology course",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Software Testing Guide - Guru99",
+            "url": "https://www.guru99.com/software-testing.html",
+            "description": "Complete testing methodology guide",
+            "platform": "Tutorial"
+          },
+          {
+            "title": "Test Case Writing Best Practices",
+            "url": "https://www.softwaretestinghelp.com/",
+            "description": "Software testing help and best practices",
+            "platform": "Blog"
+          }
+        ]
+      },
+      {
+        "title": "Performance & Load Testing - Test application scalability and reliability",
+        "learningLinks": [
+          {
+            "title": "JMeter Documentation",
+            "url": "https://jmeter.apache.org/usermanual/index.html",
+            "description": "Apache JMeter load testing tool documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "LoadRunner Official Site",
+            "url": "https://www.microfocus.com/en-us/products/loadrunner-enterprise/overview",
+            "description": "HP LoadRunner performance testing tool",
+            "platform": "Official"
+          },
+          {
+            "title": "Performance Testing Tutorial",
+            "url": "https://www.youtube.com/watch?v=iR9vHvfXHC0",
+            "description": "Load and performance testing with JMeter",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Gatling Documentation",
+            "url": "https://gatling.io/docs/gatling/tutorials/",
+            "description": "Gatling open-source load testing framework",
+            "platform": "Official"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mobile Developer",
+    "recommendations": [
+      {
+        "title": "React Native or Flutter - Cross-platform mobile development",
+        "learningLinks": [
+          {
+            "title": "React Native Documentation",
+            "url": "https://reactnative.dev/docs/getting-started",
+            "description": "Official React Native documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "Flutter Documentation",
+            "url": "https://docs.flutter.dev/",
+            "description": "Official Flutter framework documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "React Native Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=0kL6nhutjQ8",
+            "description": "Complete React Native course for beginners",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Flutter for Mobile Development - Udemy",
+            "url": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/",
+            "description": "Build iOS and Android apps with Flutter",
+            "platform": "Udemy"
+          }
+        ]
+      },
+      {
+        "title": "Native iOS (Swift) or Android (Kotlin) - Platform-specific development",
+        "learningLinks": [
+          {
+            "title": "Swift Official Documentation",
+            "url": "https://developer.apple.com/swift/resources/",
+            "description": "Apple Swift programming language documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "Kotlin Official Documentation",
+            "url": "https://kotlinlang.org/docs/home.html",
+            "description": "Kotlin programming language documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "iOS Development with Swift - Apple Developer",
+            "url": "https://developer.apple.com/tutorials/swiftui",
+            "description": "SwiftUI tutorial from Apple",
+            "platform": "Official"
+          },
+          {
+            "title": "Android Development - Google Developers",
+            "url": "https://developer.android.com/guide",
+            "description": "Official Android development guide",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "Mobile UX/UI Design - Create intuitive mobile experiences",
+        "learningLinks": [
+          {
+            "title": "Apple Human Interface Guidelines",
+            "url": "https://developer.apple.com/design/human-interface-guidelines/",
+            "description": "iOS design guidelines and best practices",
+            "platform": "Official"
+          },
+          {
+            "title": "Android Material Design",
+            "url": "https://material.io/design/",
+            "description": "Google's Material Design system",
+            "platform": "Official"
+          },
+          {
+            "title": "Mobile UX Design - Interaction Design Foundation",
+            "url": "https://www.interaction-design.org/courses/mobile-user-experience-design",
+            "description": "Mobile UX design principles and best practices",
+            "platform": "Academy"
+          },
+          {
+            "title": "Figma for Mobile Design",
+            "url": "https://www.figma.com/resources/mobile-design/",
+            "description": "Designing mobile apps with Figma",
+            "platform": "Official"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Cloud Architect",
+    "recommendations": [
+      {
+        "title": "AWS/Azure/GCP - Master one major cloud platform",
+        "learningLinks": [
+          {
+            "title": "AWS Documentation",
+            "url": "https://docs.aws.amazon.com/",
+            "description": "Complete AWS documentation and guides",
+            "platform": "Official"
+          },
+          {
+            "title": "Microsoft Azure Learn",
+            "url": "https://learn.microsoft.com/en-us/azure/",
+            "description": "Official Azure learning resources",
+            "platform": "Official"
+          },
+          {
+            "title": "Google Cloud Documentation",
+            "url": "https://cloud.google.com/docs",
+            "description": "Complete Google Cloud documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "AWS Solutions Architect Certification",
+            "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
+            "description": "AWS Solutions Architect certification prep",
+            "platform": "Official"
+          }
+        ]
+      },
+      {
+        "title": "Infrastructure as Code - Learn Terraform or CloudFormation",
+        "learningLinks": [
+          {
+            "title": "Terraform Documentation",
+            "url": "https://www.terraform.io/docs",
+            "description": "Official Terraform documentation",
+            "platform": "Official"
+          },
+          {
+            "title": "AWS CloudFormation Documentation",
+            "url": "https://docs.aws.amazon.com/cloudformation/",
+            "description": "AWS CloudFormation user guide",
+            "platform": "Official"
+          },
+          {
+            "title": "Infrastructure as Code Course - FreeCodeCamp",
+            "url": "https://www.youtube.com/watch?v=POPP2WTJ-QA",
+            "description": "Complete IaC course with Terraform and Ansible",
+            "platform": "YouTube"
+          },
+          {
+            "title": "Terraform Best Practices - Udemy",
+            "url": "https://www.udemy.com/course/terraform-aws-practical-guide/",
+            "description": "Practical Terraform course with AWS",
+            "platform": "Udemy"
+          }
+        ]
+      },
+      {
+        "title": "Security & Compliance - Implement cloud security best practices",
+        "learningLinks": [
+          {
+            "title": "AWS Well-Architected Framework",
+            "url": "https://aws.amazon.com/architecture/well-architected/",
+            "description": "AWS security and compliance best practices",
+            "platform": "Official"
+          },
+          {
+            "title": "Cloud Security Alliance",
+            "url": "https://cloudsecurityalliance.org/",
+            "description": "Cloud security best practices and certifications",
+            "platform": "Official"
+          },
+          {
+            "title": "CISSP Certification",
+            "url": "https://www.isc2.org/Certifications/CISSP",
+            "description": "Certified Information Systems Security Professional",
+            "platform": "Official"
+          },
+          {
+            "title": "Cloud Security Fundamentals - Coursera",
+            "url": "https://www.coursera.org/learn/cloud-security-basics",
+            "description": "Cloud security principles and implementation",
+            "platform": "Coursera"
+          }
+        ]
+      }
+    ]
+  }
+]
