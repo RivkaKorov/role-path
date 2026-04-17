@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://<your-username>.github.io/role-path",
+  "homepage": "https://rivkakorov.github.io/role-path",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
